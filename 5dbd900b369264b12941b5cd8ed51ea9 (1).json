@@ -1,0 +1,16 @@
+{
+    "display_name": "自动重试（智能稳定性版）",
+    "loading_order": 999999,
+    "requires": [],
+    "optional": [],
+    "js": "index.js",
+    "css": "style.css",
+    "author": "123333 and Codex",
+    "version": "1.2.0",
+    "homePage": "https://github.com/yunquan251881552/ST-auto-retry-streaming",
+    "auto_update": true,
+    "minimum_client_version": "1.12.0",
+    "hooks": {
+        "activate": "init"
+    }
+}
